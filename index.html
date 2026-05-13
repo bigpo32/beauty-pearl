@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty Pearl</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff0f5;
+      color: #333;
+    }
+    header {
+      background: #ff69b4;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: white;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 50px;
+      background: linear-gradient(to right, #ffb6c1, #ffc0cb);
+    }
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .hero button {
+      background: #ff69b4;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      border: 1px solid #ddd;
+      margin: 15px;
+      padding: 15px;
+      width: 200px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+    .product button {
+      background: #ff69b4;
+      border: none;
+      padding: 8px 15px;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    footer {
+      background: #eee;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    footer a {
+      color: #ff69b4;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beauty Pearl</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Glow With Confidence</h2>
+    <p>Discover affordable, high‑quality cosmetics for everyday beauty.</p>
+    <button onclick="showMessage()">Shop Now</button>
+  </section>
+
+  <section class="products">
+    <div class="product">
+      <img src="lipstick.jpg" alt="Lipstick">
+      <h3>Luxury Lipstick</h3>
+      <p>$10</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="cream.jpg" alt="Face Cream">
+      <h3>Moisturizing Cream</h3>
+      <p>$15</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="perfume.jpg" alt="Perfume">
+      <h3>Sweet Perfume</h3>
+      <p>$20</p>
+      <button>Add to Cart</button>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2026 Beauty Pearl</p>
+    <p>Contact: <a href="tel:0670045010">0670045010</a></p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Welcome to Beauty Pearl! Your beauty Our priority.");
+    }
+  </script>
+</body>
+</html>
